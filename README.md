@@ -4,18 +4,6 @@
 
 <h1 align="center">SkillPrompts</h1>
 
-<div align="center"><a href="https://chromewebstore.google.com/detail/skillprompts/lmonnhccbnchmhgpdmfllmallciokckl"><img src="https://raw.githubusercontent.com/Ademking/BetterViewer/master/docs/download-chrome.svg"></a>
-  <a href="https://addons.mozilla.org/en-US/firefox/addon/skillprompts/"><img src="https://raw.githubusercontent.com/Ademking/BetterViewer/master/docs/firefox.svg"></a>
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/github/release/Ademking/SkillPrompts?style=for-the-badge&sort=semver">
-  <img src="https://img.shields.io/github/stars/Ademking/SkillPrompts?style=for-the-badge&sort=semver">
-  <img src="https://img.shields.io/chrome-web-store/rating/lmonnhccbnchmhgpdmfllmallciokckl?style=for-the-badge">
-</div>
-
-<br/>
-
 A browser extension to create, organize, and reuse customizable AI prompts across multiple AI chat platforms for faster, more efficient interactions.
 
 ## Features
@@ -24,10 +12,6 @@ A browser extension to create, organize, and reuse customizable AI prompts acros
 - Quickly insert prompts into ChatGPT and other supported sites.
 - Contains a variety of pre-built prompts for different use cases.
 - Variables and reusable blocks for dynamic and flexible prompt creation. (Variables are placeholders that you can fill in with specific values when inserting a prompt, while reusable blocks are fixed pieces of text that you can manage and insert across multiple prompts.)
-
-## Demo
-
-https://github.com/user-attachments/assets/cb51fa3c-1dd8-44b9-80d8-9dbb0e39a983
 
 ## Supported Sites
 
@@ -53,25 +37,6 @@ These are not supported yet but are on the roadmap:
 
 > More to be added based on user demand and feasibility.
 
-## Installation
-
-### Chromium-based browsers (Chrome, Edge, Brave, etc.):
-
-1. Download the Chrome version from the releases page. [Click here to download](https://github.com/Ademking/SkillPrompts/releases/download/1.1.0/chrome-mv3-prod.zip)
-2. Unzip the downloaded file to a location on your computer.
-3. Open your browser and navigate to `chrome://extensions/`.
-4. Enable "Developer mode" using the toggle in the top right corner.
-5. Click "Load unpacked" and select the unzipped folder.
-6. The extension should now be installed and active. Go to a supported site and type `/` to see the prompt library.
-
-### Firefox:
-
-1. Download the Firefox version from the releases page. [Click here to download](https://github.com/Ademking/SkillPrompts/releases/download/1.1.0/firefox-mv3-prod.zip)
-2. Unzip the downloaded file to a location on your computer.
-3. Open Firefox and navigate to `about:debugging#/runtime/this-firefox`.
-4. Click "Load Temporary Add-on" and select the `manifest.json` file from the unzipped folder.
-5. The extension should now be installed and active. Go to a supported site and type `/` to see the prompt library.
-
 ## Changelog
 
 ### v1.1.0 (2026-05-13)
@@ -89,12 +54,3 @@ These are not supported yet but are on the roadmap:
 ## Contributing
 
 Contributions are welcome! If you have ideas for new features, improvements, or bug fixes, please open an issue or submit a pull request.
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## Author
-
-Adem Kouki
-[GitHub](https://github.com/Ademking) - [LinkedIn](https://www.linkedin.com/in/ademkouki/)
